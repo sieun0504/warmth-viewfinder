@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 110afa00dd0b5cd49b145a98790675a6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bgmExploring: {fileID: 8300000, guid: 9edbc96915e069b49af20588144d0cc1, type: 3}
+  - bgmAiming: {fileID: 8300000, guid: 4a6a0cb8e48d7844098790bcb8fca5f1, type: 3}
+  - bgmInspecting: {fileID: 8300000, guid: 107dd87288039eb4eb4d26347d0faba2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
